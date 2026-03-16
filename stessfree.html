@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Stress Free</title>
+<link rel="stylesheet" href="stressfree.css">
+<script src="stressfree.js"></script>
+</head>
+<body><div>
+    <h1>Welcome to Stress Free</h1>
+    <p>Make your day stress free </p>
+<button id="mybutton">stressfree</button>
+</div>
+<div>
+    <script>
+document.addEventListener("DOMContentLoaded", function() {
+    const button = document.querySelector("#mybutton");
+    let count = 0;
+    button.addEventListener("click", function() {
+        count++;
+        button.textContent = `stressfree (${count})`;
+    });
+   
+});
+</script>
+</div>
+</body>
+</html>
